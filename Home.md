@@ -1,6 +1,6 @@
 # Must have
 - Simulateur balistique basique
-   - Paramètres: composants de l'arme
+   - Paramètres: composants de l'arme, munitions
    - Affichage: plots
 - Gestion des configurations
    - Composants armes
