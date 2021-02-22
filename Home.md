@@ -4,8 +4,11 @@
    - Affichage: plots
 - Gestion des configurations
    - Composants armes
-- Base de donnée basique (armes les plus connues)
-   - Prix, poids, taille
+- Base de donnée basique:
+   - Composant: prix, poids, taille
+      - Munition
+      - Canon
+   - Configuration/arme: composants
 
 # Should have
 - Simulateur balistique avancé
@@ -15,11 +18,15 @@
    - Paramètres: externes (vent, etc.)
    - Affichage: comparer des config, plots
       - Plus de métriques (prix, poids, taille)
+   - Représentation visuelle de l'arme
 - Compte utilisateur
    - Inscription/Connexion
    - Enregistrement de configuration
    - Enregistrement de paramètres externes
-- Base de donnée plus complète
+- Base de donnée plus complète:
+   - Composant: prix, poids, taille
+      - Plateforme
+   - Configuration/arme
 
 # Nice to have
 - Simulateur balistique divin
