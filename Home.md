@@ -15,7 +15,7 @@
    - Output supp:
       - Énergie selon distance
       - Vitesse selon distance
-   - Paramètres: externes (vent, etc.)
+   - Paramètres: externes (vent, hauteur tireur/cible, distance)
    - Affichage: comparer des config, plots
       - Plus de métriques (prix, poids, taille)
    - Représentation visuelle de l'arme
