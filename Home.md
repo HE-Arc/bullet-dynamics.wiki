@@ -27,6 +27,8 @@
    - Composant: prix, poids, taille
       - Plateforme
    - Configuration/arme
+- Accessibilité:
+   - Support Daltonien
 
 # Nice to have
 - Simulateur balistique divin
