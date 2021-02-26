@@ -28,7 +28,7 @@
       - Plateforme
    - Configuration/arme
 - Accessibilité:
-   - Support Daltonien
+   - Support Daltonien: palettes color-blind-friendly
 
 # Nice to have
 - Simulateur balistique divin
