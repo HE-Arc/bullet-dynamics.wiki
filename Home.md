@@ -31,6 +31,7 @@
 # Nice to have
 - Accessibilité:
    - Support Daltonien: palettes color-blind-friendly
+   - Contrast checker
 - Simulateur balistique divin
    - Scope des armes: visualisation image
    - Gestion de l'effet Coriolis
