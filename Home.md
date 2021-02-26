@@ -27,10 +27,10 @@
    - Composant: prix, poids, taille
       - Plateforme
    - Configuration/arme
-- Accessibilité:
-   - Support Daltonien: palettes color-blind-friendly
 
 # Nice to have
+- Accessibilité:
+   - Support Daltonien: palettes color-blind-friendly
 - Simulateur balistique divin
    - Scope des armes: visualisation image
    - Gestion de l'effet Coriolis
