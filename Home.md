@@ -6,6 +6,11 @@
 ## Server connection
 - `ssh -p 1444 poweruser@bullet.srvz-webapp.he-arc.ch`
 
+## Database connection
+- `mysql -u$GROUPNAME -p$PASSWORD -h$MYSQL_HOST`
+
+We did this fix: https://stackoverflow.com/questions/61649764/mysql-error-2026-ssl-connection-error-ubuntu-20-04
+
 ## Backend procedure
 - `python manage.py migrate`
 - `python manage.py seed`
