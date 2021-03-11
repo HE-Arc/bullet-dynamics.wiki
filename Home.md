@@ -13,7 +13,7 @@ We did this fix: https://stackoverflow.com/questions/61649764/mysql-error-2026-s
 
 ## Git procedure
 - https://www.cyberciti.biz/faq/how-to-set-up-ssh-keys-on-linux-unix/
-- `git status`, `git pull`, `git checkout dev` ou `git checkout master`
+- `git status`, `git pull`, `git checkout dev` or `git checkout master`
 
 ## Backend procedure
 - `python manage.py migrate`
