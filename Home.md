@@ -11,6 +11,9 @@
 
 We did this fix: https://stackoverflow.com/questions/61649764/mysql-error-2026-ssl-connection-error-ubuntu-20-04
 
+## Git procedure
+- https://www.cyberciti.biz/faq/how-to-set-up-ssh-keys-on-linux-unix/
+
 ## Backend procedure
 - `python manage.py migrate`
 - `python manage.py seed`
