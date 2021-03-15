@@ -16,9 +16,12 @@ We did this fix: https://stackoverflow.com/questions/61649764/mysql-error-2026-s
 - `git status`, `git pull`, `git checkout dev` or `git checkout master`
 
 ## Backend procedure
-- `python manage.py migrate`
-- `python manage.py seed`
-- `python manage.py run server`
+- Create database admin : `winpty python createsuperuser`
+- Launch server : `python manage.py run server`
+- Migrate new models : `python manage.py migrate`
+- Migrate change in models : `python manage.py makemigrations`
+- Seed with random datas : `python manage.py seed api --number=X`
+- Flush database (including db admins) : `python manage.py flush`
 
 ## Frontend procedure
 - Dev: `npm run serve`
