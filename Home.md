@@ -24,5 +24,6 @@ We did this fix: https://stackoverflow.com/questions/61649764/mysql-error-2026-s
 - Flush database (including db admins) : `python manage.py flush`
 
 ## Frontend procedure
+- Update package: `npm update`
 - Dev: `npm run serve`
 - Production: `npm run build`
