@@ -17,7 +17,7 @@ We did this fix: https://stackoverflow.com/questions/61649764/mysql-error-2026-s
 
 ## Backend procedure
 - Create database admin : `winpty python createsuperuser`
-- Launch server : `python manage.py run server`
+- Launch server : `python manage.py runserver`
 - Migrate new models : `python manage.py migrate`
 - Migrate change in models : `python manage.py makemigrations`
 - Seed with random datas : `python manage.py seed api --number=X`
