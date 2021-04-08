@@ -16,7 +16,7 @@ We did this fix: https://stackoverflow.com/questions/61649764/mysql-error-2026-s
 - `git status`, `git pull`, `git checkout dev` or `git checkout master`
 
 ## Backend procedure
-- Create database admin : `winpty python manage.py createsuperuser`
+- Create database admin : `(winpty) python manage.py createsuperuser`
 - Launch server : `python manage.py runserver`
 - Migrate new models : `python manage.py migrate`
 - Migrate change in models : `python manage.py makemigrations`
