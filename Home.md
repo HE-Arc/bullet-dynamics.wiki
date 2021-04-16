@@ -22,6 +22,8 @@ We did this fix: https://stackoverflow.com/questions/61649764/mysql-error-2026-s
 - Migrate change in models : `python manage.py makemigrations`
 - Seed with random datas : `python manage.py seed api --number=X`
 - Flush database (including db admins) : `python manage.py flush`
+### Avec Mysql
+- Lancer le server mysql : MYSQL_PATH\mysqld.exe --console (en mode admin sur windows)
 
 ## Frontend procedure
 - Update package: `npm update`
