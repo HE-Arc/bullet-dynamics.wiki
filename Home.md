@@ -20,7 +20,7 @@ We did this fix: https://stackoverflow.com/questions/61649764/mysql-error-2026-s
 - Launch server : `python manage.py runserver`
 - Migrate new models : `python manage.py migrate`
 - Migrate change in models : `python manage.py makemigrations`
-- Seed with random datas : `python manage.py seed api --number=X`
+- Seed database : `python manage.py loaddata seed.json`
 - Flush database (including db admins) : `python manage.py flush`
 ### Avec Mysql
 - Lancer le server mysql : C:\Program Files\MySQL\MySQL Server 8.0\bin> mysqld.exe --console (en mode admin sur windows)
