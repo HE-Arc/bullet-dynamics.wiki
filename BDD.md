@@ -5,7 +5,8 @@
 ![](db/dbdiagram.png)
 
 ## API
-
+| Methode| Url | Action |
+| --- | --- | --- |
 | POST, GET | /api/configs/ | Créer, Obtenir la liste |
 | PATCH, DELETE, GET | /api/configs/\&lt;id\&gt;/ | Update, Supprimer, Obtenir un élément |
 | PATCH, DELETE, GET | /api/users/\&lt;username\&gt/; | Update, Supprimer, Obtenir un utilisateur |
