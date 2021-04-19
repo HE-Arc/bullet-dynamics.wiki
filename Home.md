@@ -2,6 +2,7 @@
 - [Cahier des charges](Specifications)
 - [Base de donnée](BDD)
 - [Maquette](maquette)
+- [Présentation](BulletDynamics.pdf)
 
 ## Server connection
 - `ssh -p 1444 poweruser@bullet.srvz-webapp.he-arc.ch`
