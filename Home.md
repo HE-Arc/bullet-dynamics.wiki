@@ -1,6 +1,6 @@
 # Bullet dynamics
 - [Cahier des charges](Specifications)
-- [Schéma base de donnée](database_schema.pdf) (pdf)
+- [Schéma base de donnée](db/dbdiagram.png) (png)
 - [Maquette](maquette)
 
 ## Server connection
